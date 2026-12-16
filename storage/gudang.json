@@ -1,0 +1,43 @@
+[
+    {
+        "id": 1,
+        "nama_barang": "bakso",
+        "harga_barang": "23000",
+        "stok_barang": "50",
+        "stok_masuk": "2026-11-05T05:43:43.752717Z"
+    },
+    {
+        "id": 3,
+        "nama_barang": "telur",
+        "harga_barang": "25000",
+        "stok_barang": "76",
+        "stok_masuk": "2026-11-05T05:44:47.557972Z"
+    },
+    {
+        "id": 4,
+        "nama_barang": "chitato",
+        "harga_barang": "3000",
+        "stok_barang": "15",
+        "stok_masuk": "2026-11-05T06:12:24.232402Z"
+    },
+    {
+        "id": 7,
+        "nama_barang": "jagung",
+        "harga_barang": "4000",
+        "stok_barang": "23",
+        "kategori_barang": "sayur",
+        "vendor": "budiman",
+        "expired_date": "15 November 2034",
+        "stok_masuk": "2026-11-05T06:37:17.272868Z"
+    },
+    {
+        "id": 8,
+        "nama_barang": "tepung terigu",
+        "harga_barang": "14000",
+        "stok_barang": "15",
+        "kategori_barang": "bahan roti",
+        "vendor": "segitigabiru",
+        "expired_date": "15 November 2004",
+        "stok_masuk": "2026-11-05T06:41:02.456826Z"
+    }
+]
